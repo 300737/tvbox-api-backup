@@ -1631,33 +1631,6 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
-    },
-    {
-      "key": "影视iy",
-      "name": "影视iy",
-      "type": 3,
-      "api": "https://mpimg.cn/down.php/a9b8ced9c81a230f4239c7c6f4e4d3d3.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "库克",
-      "name": "库克",
-      "type": 3,
-      "api": "https://pan.szfx.top/down.php/0c3d47e0fc18c4f792605869b341f64a.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "河豚",
-      "name": "河豚",
-      "type": 3,
-      "api": "https://pan.szfx.top/down.php/557ba3026165030a445ab170c81c6d1f.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
     }
   ],
   "parses": [
