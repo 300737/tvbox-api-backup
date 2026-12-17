@@ -95,7 +95,6 @@ ds05|🍀都司资源|type: 0|api: http://y.ds05.cn/zyapi.php
 feifan|🍀非凡资源|type: 1|api: http://ffzy5.tv/api.php/provide/vod
 tianya|🍀天涯资源|type: 1|api: https://tyyszy.com/api.php/provide/vod
 wujin|🍀无尽资源|type: 1|api: https://api.wujinapi.com/api.php/provide/vod
-feifanapi|🍀非凡API|type: 1|api: https://api.ffzyapi.com/api.php/provide/vod
 feifancj2|🍀非凡采集HTTPS|type: 1|api: https://cj.ffzyapi.com/api.php/provide/vod
 baofeng2|🍀暴风APP|type: 1|api: https://app.bfzyapi.com/api.php/provide/vod
 guangsu2|🍀光速HTTP|type: 1|api: http://api.guangsuapi.com/api.php/provide/vod
@@ -115,6 +114,7 @@ suonisd|🍀索尼-闪电|type: 1|api: https://xsd.sdzyapi.com/api.php/provide/v
 说明|⚠️使用说明|type: 1|api: https://gh-proxy.com/raw.githubusercontent.com/lubin776/0/refs/heads/main/tvbox/x/lib/使用说明.json
 3|👖体育|type: 1|api: https://jsnzkpg.de5.net/t4.json
 柚子资源|🍊柚子资源|type: 0|api: https://api.yzzy-api.com/inc/api.php
+feifanapi|🍀非凡API|type: 1|api: https://api.ffzyapi.com/api.php/provide/vod
 豆瓣|豆瓣 | 采集|type: 1|api: https://caiji.dbzy5.com/api.php/provide/vod/
 光速资源|🌼光速┃资源🌼|type: 1|api: https://api.guangsuapi.com/api.php/provide/vod/
 cms_subo|速播┃资源|type: 1|api: https://subocj.com/api.php/provide/vod/

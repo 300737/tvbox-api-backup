@@ -99,7 +99,6 @@ jieyingshi|界影|type: 3|api: https://fastlink.cokey.xyz/f/5rMnUd/jieyingshi.py
 qw|七味|type: 3|api: https://pan.vron.cn/down.php/64c724e1188ce33d5e8f04eccbcd455e.py
 bilibili|B站｜星源|type: 3|api: https://11405.kstore.space/xiaye/js/哔哩合集.py
 bl|♨️小哩｜4K测试|type: 3|api: https://gh-proxy.com/raw.githubusercontent.com/IY-CPU/IY/main/lib/bl.py
-妙看|🌀妙看｜1920|type: 3|api: https://gh-proxy.com/raw.githubusercontent.com/IY-CPU/IY/main/lib/4kvms.py
 红果短剧|🎬红果｜短剧|type: 3|api: https://gh-proxy.com/raw.githubusercontent.com/IY-CPU/IY/main/lib/hgdj.py
 爱听音乐|📻爱听┃音乐|type: 3|api: https://0.12yue.de5.net/5/lib/爱听音乐.py
 咕噜1080p.py|咕噜1080|type: 3|api: http://150.158.52.248/tgyg/py/咕噜1080p.py
@@ -136,6 +135,7 @@ fy|♨️枫叶｜免扫|type: 3|api: https://0.12yue.de5.net/5/lib/fy.py
 24|👖听书|type: 3|api: https://jsnz.pages.dev/f/d44dd2cf.py
 25|👖有声|type: 3|api: https://jsnz.pages.dev/f/e126d1e4.py
 测试专用|📌测试|type: 3|api: https://jsnz.pages.dev/f/e7124867.py
+妙看|🌀妙看｜1920|type: 3|api: https://gh-proxy.com/raw.githubusercontent.com/IY-CPU/IY/main/lib/4kvms.py
 py_xlys|雪落影视[py]|type: 3|api: https://clun.top/py/xlys.py
 py_dantatv|蛋挞影视[py]|type: 3|api: https://clun.top/py/dantatv.py
 py_ysttv|影视天堂[py]|type: 3|api: https://clun.top/py/ysttv.py
