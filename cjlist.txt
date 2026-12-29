@@ -112,7 +112,7 @@ piaoling|🍀飘零资源|type: 1|api: https://p2100.net/api.php/provide/vod
 hongniu3|🍀红牛资源3|type: 1|api: https://www.hongniuzy3.com/api.php/provide/vod
 suonisd|🍀索尼-闪电|type: 1|api: https://xsd.sdzyapi.com/api.php/provide/vod
 说明|⚠️使用说明|type: 1|api: https://gh-proxy.com/raw.githubusercontent.com/lubin776/0/refs/heads/main/tvbox/x/lib/使用说明.json
-3|👖体育|type: 1|api: https://jsnzkpg.de5.net/t4.json
+3|👖体育|type: 1|api: https://ty.jsnzkpg.de5.net/t4.json
 柚子资源|🍊柚子资源|type: 0|api: https://api.yzzy-api.com/inc/api.php
 feifanapi|🍀非凡API|type: 1|api: https://api.ffzyapi.com/api.php/provide/vod
 豆瓣|豆瓣 | 采集|type: 1|api: https://caiji.dbzy5.com/api.php/provide/vod/
